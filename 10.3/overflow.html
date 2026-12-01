@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Overflow</title>
+    <style>
+        .box {
+            width: 300px;
+            height: 300px;
+            border: 3px solid tomato;
+            overflow: auto;
+            /* overflow-x: hidden; */
+            overflow-y: auto;
+        }
+
+        /* #box-1{
+            overflow: scroll;
+            overflow-x: hidden;
+        } */
+        /* #box-2{
+            overflow: scroll;
+            overflow-x: hidden;
+        } */
+        .ellipsis{
+            width: 200px;
+            border: 2px solid pink;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            /* text-overflow: clip; */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <p title="I am a serious learner. I am investing at least 4-6 hours every single day. No gap at all" class="ellipsis">
+            I am a serious learner. I am investing at least 4-6 hours every single day. No gap at all
+        </p>
+    </div>
+    <section>
+        <div id="box-1" class="box">
+            <h3>My Text Box-1</h3>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsam voluptas libero pariatur fugiat illo.
+            Recusandae consequatur totam soluta quos officia tempora placeat, esse consequuntur sed quod error provident
+            quam libero vero commodi obcaecati minus. Consectetur odio eos, consequatur soluta suscipit qui, sequi quo
+            eveniet exercitationem explicabo laudantium excepturi molestiae quos id iste, aperiam eius aliquam at.
+            Obcaecati, vero eligendi nihil delectus fugiat dicta explicabo. Commodi odio, neque omnis deleniti vero,
+            sint officia quis velit iure suscipit ipsum corporis recusandae! Nulla est minus beatae possimus tempore
+            modi, ipsum sequi rerum commodi enim quidem, consectetur autem aspernatur nam fugiat! Debitis, magnam soluta
+            corrupti minima harum minus deleniti sunt voluptates est quisquam, unde, itaque neque eius quasi facilis sit
+            ut quidem tempora. Quis, atque? Tempore, necessitatibus facilis! Ex molestias sequi debitis dolorum facilis
+            maxime aperiam nulla cumque consectetur modi provident asperiores corrupti, dicta omnis nobis magnam
+            incidunt similique inventore fugit culpa suscipit recusandae nam at consequuntur! Quae minus doloribus
+            dolores. Facilis doloremque eaque dolorum architecto non omnis modi aliquam. Fuga omnis odit debitis esse,
+            explicabo inventore quasi aliquid quia odio nostrum nihil eveniet ex magnam vitae nam accusamus id laborum
+            labore vel porro dolore voluptate reiciendis pariatur. Aperiam harum illum facere similique, odit nesciunt
+            non totam minima, quidem laboriosam incidunt, quas nulla obcaecati dolor veniam asperiores magnam
+            consectetur praesentium impedit est. Dolorum perferendis voluptatem repellendus exercitationem? Dignissimos
+            pariatur eius cum expedita ex eligendi earum! Obcaecati, itaque. Quia quaerat corporis sit. Reprehenderit id
+            unde, adipisci harum est voluptatum cupiditate modi recusandae asperiores eum expedita.
+        </div>
+        <div id="box-2" class="box">
+            <h3>My Text Box-2</h3>
+            Saepe tenetur laudantium ratione culpa perspiciatis! Facilis nam sapiente dicta at omnis odit pariatur
+            commodi tempora nostrum ratione suscipit obcaecati a ducimus, amet cum magnam excepturi maiores enim quod
+            deleniti quisquam! Quo omnis hic nulla aliquam sed? Repellat architecto aperiam amet similique ab,
+            recusandae sunt vel. Praesentium neque fugiat, explicabo ducimus deleniti voluptatibus possimus suscipit
+            quae aut? Exercitationem veniam voluptate cupiditate temporibus quaerat iusto necessitatibus, autem, aliquid
+            est doloribus sapiente nesciunt, aut aspernatur quasi beatae impedit quam tempore dolores assumenda
+            voluptates saepe nihil natus ut a! Reiciendis, corporis officiis tempore sint error expedita atque repellat
+            iure similique? Laboriosam numquam rerum rem eveniet autem consequuntur temporibus voluptate eius eum, a
+            minima qui cumque, quas ipsam enim architecto perferendis ipsa, praesentium voluptatum! Maiores libero
+            veritatis obcaecati dolorem, omnis nulla architecto dolor officiis laboriosam neque vero doloremque? Unde
+            pariatur adipisci perspiciatis doloribus dolores, recusandae commodi odio ullam dolorem, similique eos
+            numquam dolor velit optio corporis laborum quod ducimus. Debitis blanditiis doloribus, labore qui totam
+            dicta dolores veniam eius voluptas placeat nesciunt aliquid praesentium molestiae enim illo! Cumque
+            reprehenderit, dolorem distinctio et iste nihil laborum labore maiores nulla impedit magnam officia iusto
+            exercitationem tempore magni tenetur recusandae atque inventore mollitia fugiat? Autem asperiores vitae
+            necessitatibus provident quasi nihil sint consequuntur, odit minus tempora ad numquam nesciunt deleniti.
+            Officiis eligendi aperiam officia sunt molestiae quae beatae odio repellat architecto nobis consequuntur
+            sit, voluptas dignissimos molestias dolorum, itaque, repellendus praesentium dolorem aspernatur laudantium.
+            Non laudantium exercitationem dolor aspernatur eos excepturi aliquid cum. Eveniet qui laborum tenetur.
+        </div>
+        <div id="box-3" class="box">
+            <h3>My Text Box-3</h3>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsam voluptas libero pariatur fugiat illo.
+            Recusandae consequatur totam soluta quos officia tempora placeat, esse consequuntur sed quod error provident
+            quam libero vero commodi obcaecati minus. Consectetur odio eos, consequatur soluta suscipit qui, sequi quo
+            eveniet exercitationem explicabo laudantium excepturi molestiae quos id iste, aperiam eius aliquam at.
+            Obcaecati, vero eligendi nihil delectus fugiat dicta explicabo. Commodi odio, neque omnis deleniti vero,
+            sint officia quis velit iure suscipit ipsum corporis recusandae! Nulla est minus beatae possimus tempore
+            modi, ipsum sequi rerum commodi enim quidem, consectetur autem aspernatur nam fugiat! Debitis, magnam soluta
+            corrupti minima harum minus deleniti sunt voluptates est quisquam, unde, itaque neque eius quasi facilis sit
+            ut quidem tempora. Quis, atque? Tempore, necessitatibus facilis! Ex molestias sequi debitis dolorum facilis
+            maxime aperiam nulla cumque consectetur modi provident asperiores corrupti, dicta omnis nobis magnam
+            incidunt similique inventore fugit culpa suscipit recusandae nam at consequuntur! Quae minus doloribus
+            dolores. Facilis doloremque eaque dolorum architecto non omnis modi aliquam. Fuga omnis odit debitis esse,
+            explicabo inventore quasi aliquid quia odio nostrum nihil eveniet ex magnam vitae nam accusamus id laborum
+            labore vel porro dolore voluptate reiciendis pariatur. Aperiam harum illum facere similique, odit nesciunt
+            non totam minima, quidem laboriosam incidunt, quas nulla obcaecati dolor veniam asperiores magnam
+            consectetur praesentium impedit est. Dolorum perferendis voluptatem repellendus exercitationem? Dignissimos
+            pariatur eius cum expedita ex eligendi earum! Obcaecati, itaque. Quia quaerat corporis sit. Reprehenderit id
+            unde, adipisci harum est voluptatum cupiditate modi recusandae asperiores eum expedita.
+        </div>
+    </section>
+</body>
+
+</html>
